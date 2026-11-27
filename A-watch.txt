@@ -1,0 +1,13 @@
+Two `state.mjs watch` on one loop, then one dashboard click (pause):
+
+BEFORE main 52c07d1
+watch #1 (started first):
+  {"kind":"dashboard-pause","message":"loop paused from the dashboard"}
+watch #2 (started 0.8 s later):
+  {"kind":"dashboard-pause","message":"loop paused from the dashboard"}
+
+AFTER feat/t3-host 0fa2a7a
+watch #1 (started first):
+  {"kind":"watch-replaced"}
+watch #2 (started 0.8 s later):
+  {"kind":"dashboard-pause","message":"loop paused from the dashboard"}
