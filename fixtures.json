@@ -1,0 +1,13 @@
+{
+  "_note": "Made-up GitHub data for the mineBy PR screenshots. No real org, repo, PR or account.",
+  "me": "dana",
+  "pulls": [
+    { "repo": "acme/storefront",    "number": 41, "title": "feat(cart): keep the cart across devices",            "author": "dana",         "assignees": [],       "branch": "feat/cart-sync",        "mergeable_state": "clean",    "checks": "success", "approvedBy": ["alex"], "threads": 0 },
+    { "repo": "acme/storefront",    "number": 44, "title": "fix(search): match accented product names",            "author": "dana",         "assignees": [],       "branch": "fix/search-accents",    "mergeable_state": "blocked",  "checks": "failure", "approvedBy": [],       "threads": 0 },
+    { "repo": "acme/checkout-api",  "number": 17, "title": "feat(orders): idempotent order creation",              "author": "dana",         "assignees": [],       "branch": "feat/idempotent-orders","mergeable_state": "clean",    "checks": "success", "approvedBy": ["alex"], "threads": 0 },
+    { "repo": "acme/checkout-api",  "number": 19, "title": "refactor(payments): one retry policy for all providers","author": "dana",        "assignees": [],       "branch": "refactor/retry-policy", "mergeable_state": "blocked",  "checks": "success", "approvedBy": [],       "threads": 2 },
+    { "repo": "acme/storefront",    "number": 39, "title": "chore(deps): update vite to v7",                       "author": "renovate[bot]", "assignees": [],       "branch": "renovate/vite-7.x",     "mergeable_state": "blocked",  "checks": "success", "approvedBy": [],       "threads": 0 },
+    { "repo": "acme/checkout-api",  "number": 15, "title": "chore(deps): update fastify to v5.4",                  "author": "renovate[bot]", "assignees": [],       "branch": "renovate/fastify-5.x",  "mergeable_state": "blocked",  "checks": "success", "approvedBy": [],       "threads": 0 },
+    { "repo": "acme/storefront",    "number": 43, "title": "feat(wishlist): share a wishlist by link",             "author": "alex",          "assignees": ["alex"], "branch": "feat/wishlist-share",   "mergeable_state": "blocked",  "checks": "success", "approvedBy": [],       "threads": 0 }
+  ]
+}

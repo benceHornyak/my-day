@@ -1,0 +1,74 @@
+[
+  {
+    "scenario": "before-both",
+    "commit": "52c07d1",
+    "mineBy": "both",
+    "loopMd": "---\nforge: github\ntracker: none\ngroup: acme/\nmineBy: both\n---\n# Loop\n## Files\n",
+    "searches": [
+      {
+        "search": "is:pr is:open assignee:@me org:acme",
+        "hits": 0
+      }
+    ],
+    "tracked": []
+  },
+  {
+    "scenario": "after-default",
+    "commit": "37f5ade",
+    "mineBy": null,
+    "loopMd": "---\nforge: github\ntracker: none\ngroup: acme/\n---\n# Loop\n## Files\n",
+    "searches": [
+      {
+        "search": "is:pr is:open assignee:@me org:acme",
+        "hits": 0
+      }
+    ],
+    "tracked": []
+  },
+  {
+    "scenario": "after-both",
+    "commit": "37f5ade",
+    "mineBy": "both",
+    "loopMd": "---\nforge: github\ntracker: none\ngroup: acme/\nmineBy: both\n---\n# Loop\n## Files\n",
+    "searches": [
+      {
+        "search": "is:pr is:open author:@me org:acme",
+        "hits": 4
+      },
+      {
+        "search": "is:pr is:open assignee:@me org:acme",
+        "hits": 0
+      }
+    ],
+    "tracked": [
+      "github:acme/storefront#41",
+      "github:acme/storefront#44",
+      "github:acme/checkout-api#17",
+      "github:acme/checkout-api#19"
+    ]
+  },
+  {
+    "scenario": "after-author-unassigned",
+    "commit": "37f5ade",
+    "mineBy": "author, unassigned",
+    "loopMd": "---\nforge: github\ntracker: none\ngroup: acme/\nmineBy: author, unassigned\n---\n# Loop\n## Files\n",
+    "searches": [
+      {
+        "search": "is:pr is:open author:@me org:acme",
+        "hits": 4
+      },
+      {
+        "search": "is:pr is:open no:assignee org:acme",
+        "hits": 6
+      }
+    ],
+    "tracked": [
+      "github:acme/storefront#41",
+      "github:acme/storefront#44",
+      "github:acme/checkout-api#17",
+      "github:acme/checkout-api#19",
+      "github:acme/storefront#39",
+      "github:acme/checkout-api#15"
+    ]
+  }
+]
